@@ -41,7 +41,7 @@
   },
   "homepage": "https://github.com/bunny-goorm/bs-toolkit#readme",
   "devDependencies": {
-    "@types/node": "^22.15.17",
+    "@types/node": "^24.0.10",
     "ts-node": "^10.9.2",
     "tsup": "^8.5.0",
     "typescript": "^5.8.3",
